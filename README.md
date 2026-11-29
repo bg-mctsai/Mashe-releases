@@ -129,6 +129,10 @@ Claude 的用量有上限，到時間才會重算。白天常常不夠用，你�
 4. 第一次啟動時，角色會先打招呼，接著開「開始使用」檢查頁。照頁面補裝缺少的項目。
 5. 桌面出現角色後，點左下角的碼舍按鈕就能開 Claude。
 
+所有功能都在碼舍選單裡：
+
+<img src="docs/images/menu.png" width="260" alt="碼舍選單：開 Claude、用 VSCode 開、角色、碼舍直連、排程、作品牆、碼舍日報、成就、設定、關於、關閉">
+
 喜歡用指令安裝的話：
 
 ```powershell
@@ -168,7 +172,7 @@ irm https://raw.githubusercontent.com/bg-mctsai/Mashe-releases/main/install.ps1 
 1. 按「其他資訊」。
 2. 按「仍要執行」。
 
-<!-- TODO 截圖：SmartScreen 兩步 -->
+<img src="docs/images/smartscreen.png" width="420" alt="「Windows 已保護您的電腦」視窗，按過「其他資訊」後出現「仍要執行」按鈕，按鈕用紅框標出">
 
 ## 常見問題
 
