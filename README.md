@@ -172,8 +172,6 @@ irm https://raw.githubusercontent.com/bg-mctsai/Mashe-releases/main/install.ps1 
 1. 按「其他資訊」。
 2. 按「仍要執行」。
 
-<img src="docs/images/smartscreen.png" width="420" alt="「Windows 已保護您的電腦」視窗，按過「其他資訊」後出現「仍要執行」按鈕，按鈕用紅框標出">
-
 ## 常見問題
 
 **會拖慢 Claude 嗎？**
