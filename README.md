@@ -12,7 +12,7 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 ![Claude Code](https://img.shields.io/badge/for-Claude%20Code-D97757)
 
-### [⬇️ 下載 MaBao-Setup.exe](https://github.com/bg-mctsai/Mashe-releases/releases/latest)
+### [⬇️ 下載 Mashe-Setup.exe](https://github.com/bg-mctsai/Mashe-releases/releases/latest)
 
 <!-- TODO 主視覺：之後可換成實際錄的畫面（角色隨 Claude 讀檔 → 改檔 → 等允許 → 完成換表情） -->
 <img src="docs/images/colleague.webp" width="300" alt="角色「小暖（暗戀你的同事）」揮手說：前輩～交給我嘛！只幫你一個喔">
@@ -123,11 +123,15 @@ Claude 的用量有上限，到時間才會重算。白天常常不夠用，你�
 
 ## 快速開始
 
-1. 下載最新的 [`MaBao-Setup-<版號>.exe`](https://github.com/bg-mctsai/Mashe-releases/releases/latest) 並執行。
+1. 下載最新的 [`Mashe-Setup-<版號>.exe`](https://github.com/bg-mctsai/Mashe-releases/releases/latest) 並執行。
 2. 選語言（繁體中文或 English），勾選要掛上碼舍的 Claude 帳號。
 3. 按「安裝」。
 4. 第一次啟動時，角色會先打招呼，接著開「開始使用」檢查頁。照頁面補裝缺少的項目。
 5. 桌面出現角色後，點左下角的碼舍按鈕就能開 Claude。
+
+所有功能都在碼舍選單裡：
+
+<img src="docs/images/menu.png" width="260" alt="碼舍選單：開 Claude、用 VSCode 開、角色、碼舍直連、排程、作品牆、碼舍日報、成就、設定、關於、關閉">
 
 喜歡用指令安裝的話：
 
@@ -156,7 +160,7 @@ irm https://raw.githubusercontent.com/bg-mctsai/Mashe-releases/main/install.ps1 
 想自己驗證安裝檔時，在下載資料夾執行：
 
 ```powershell
-(Get-FileHash .\MaBao-Setup-<版號>.exe -Algorithm SHA256).Hash
+(Get-FileHash .\Mashe-Setup-<版號>.exe -Algorithm SHA256).Hash
 ```
 
 把結果和 `SHA256SUMS` 裡同名那一行比對。大小寫不同沒關係。
@@ -167,8 +171,6 @@ irm https://raw.githubusercontent.com/bg-mctsai/Mashe-releases/main/install.ps1 
 
 1. 按「其他資訊」。
 2. 按「仍要執行」。
-
-<!-- TODO 截圖：SmartScreen 兩步 -->
 
 ## 常見問題
 
